@@ -131,5 +131,8 @@ tvbs.com.tw##.lg\:bottom-16.lg\:right-8.z-50.bottom-34.right-8.fixed
 ||scdn.line-apps.com^
 ||ad.line-scdn.net^
 ||crashsight.wetest.net^
-
+ctinews.com##.reading
+ctinews.com##.pointer-events-none.fixed.scrolltop-pin
+ctinews.com##.bottom-0.fixed
+ctinews.com##.promote-items.article-promote-items
 
